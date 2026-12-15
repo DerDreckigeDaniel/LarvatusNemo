@@ -292,7 +292,7 @@ public class Spiel {
         int p = auswahl[wahl - 1];
         lebt[p] = false;
         vomSpielerGetoetet[p] = true;
-        System.out.println("\nDu hast " + PERSONEN[p].name() + " getötet.");
+        System.out.printf(Texte.TOETUNG, PERSONEN[p].name());
 
         if (p == PERSON_JOHAN) {
             if (anzahlUnschuldigGetoetet() == 0) {

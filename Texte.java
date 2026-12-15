@@ -126,4 +126,25 @@ public class Texte {
             "\n" +
             "Er steht auf. Zum ersten Mal bewegt er sich nicht wie ein Mensch.\n" +
             "\n*** SCHLECHTES ENDE ***";
+
+    // Szene, wenn der Spieler am Abend jemanden tötet (%s = Name)
+    public static final String TOETUNG =
+            "\n" +
+            "   Du hebst die Waffe. Der Raum wird still.\n" +
+            "\n" +
+            "              . . .\n" +
+            "\n" +
+            "   ####     ###    #   #    ####    #\n" +
+            "   #   #   #   #   ##  #   #        #\n" +
+            "   ####    #####   # # #   #  ##    #\n" +
+            "   #   #   #   #   #  ##   #   #     \n" +
+            "   ####    #   #   #   #    ###     #\n" +
+            "\n" +
+            "   Die Lampe flackert.   *   *   *\n" +
+            "   Ein Stuhl kippt um.\n" +
+            "\n" +
+            "   %s liegt am Boden.\n" +
+            "   Alle sehen dich an.\n" +
+            "\n" +
+            "   ----------------------------------------\n";
 }
