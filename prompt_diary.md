@@ -234,6 +234,28 @@ Den Debugging-Screenshot habe ich selbst in IntelliJ gemacht.
 
 ---
 
+## Eintrag 13 – Spielbarer Kern für die Endabgabe (15.12.2026)
+
+**Prompt:**
+> Screenshot der Endabgabe (mind. 5 fertige Features, ✅ in features.md, Code kompiliert, 3-Minuten-Video) mit: „Kannst du es mir schnell fertigstellen, ich muss es gleich präsentieren.“
+
+**Ergebnis:** Unter Zeitdruck hat Claude in einem Schritt den spielbaren Kern des Spiels umgesetzt, nicht wie bisher Feature für Feature:
+- `Raum.java` und `Person.java` als Records für feste Daten
+- `Spiel.java` mit Tagesablauf (5 Aktionen), Aktionsmenü, Bewegung zwischen den Räumen, Gesprächen, Untersuchung der Vitalwerte (Johan hat immer Lehrbuchwerte), Durchsuchen (Kuckuck-Text im Gemeinschaftsraum), Abendentscheidung, Nacht mit fester Opferreihenfolge, drei Enden und Schlussbilanz
+- Veränderlicher Zustand in Arrays (`lebt`, `aufenthalt`, `vomSpielerGetoetet`), wie in agents.md festgelegt
+- `Texte.java` erweitert um Gesprächszeilen, Kuckuck-Text und Endtexte
+- Alle drei Enden wurden mit automatischen Testdurchläufen geprüft.
+
+Umgesetzt ist auch meine Regel aus dem Gespräch vom 24.11.: Ist das nächste Opfer schon tot, stirbt in dieser Nacht niemand, und die Reihenfolge rückt weiter. Das schlechte Ende greift bei höchstens einem verbleibenden Menschen.
+
+`features.md` (18 Features mit ✅), `manual.md` und `memory.md` wurden aktualisiert.
+
+**Meine Entscheidung:** Übernommen.
+
+**Reflexion:** Hier habe ich die Arbeitsweise aus agents.md („ein Feature pro Schritt, mit Erklärung“) wegen des Zeitdrucks nicht eingehalten. Den neuen Code muss ich mir nachträglich erarbeiten.
+
+---
+
 ## Übersicht: Wie die Projektdateien entstanden sind
 
 | Datei | Entstehung |
@@ -244,7 +266,8 @@ Den Debugging-Screenshot habe ich selbst in IntelliJ gemacht.
 | `agents.md` | Von Claude erstellt (Eintrag 7) und mit den LV-Unterlagen präzisiert (Einträge 9, 10) |
 | `prompt_diary.md` | Mit Claude aus dem Chatverlauf zusammengefasst, von mir geprüft |
 | `Main.java`, `Texte.java` | Von Claude schrittweise mit Erklärung geschrieben (Eintrag 11) |
-| `manual.md` | Von Claude für die Abgabe in Woche 8 erstellt (Eintrag 12) |
+| `manual.md` | Von Claude für die Abgabe in Woche 8 erstellt (Eintrag 12), für die Endabgabe erweitert (Eintrag 13) |
+| `Spiel.java`, `Raum.java`, `Person.java` | Von Claude für die Endabgabe geschrieben (Eintrag 13) |
 
 ## Übersicht: Wer welche Idee eingebracht hat
 

@@ -11,7 +11,7 @@
 - **Autor:** Daniel Redl
 - **Kontext:** Persönliches Semesterprojekt, Wirtschaftsinformatik, FH Technikum Wien (LV Strukturierte Programmierung)
 - **Ziel der LV:** Wissen praktisch anwenden und generative KI beim Programmieren einsetzen und dokumentieren
-- **Status:** Umsetzung begonnen. Fertig: Feature 1 (Hauptmenü) und 3 (Anleitung) in `Main.java` und `Texte.java`. Nächster Schritt: Features 2, 4, 5 (Räume und Bewegung).
+- **Status:** Spielbarer Kern fertig (Code: `Main.java`, `Spiel.java`, `Texte.java`, `Raum.java`, `Person.java`). Fertige Features stehen mit ✅ in `features.md`.
 
 ## 2. Technische Vorgaben (verbindlich)
 > „The project should use structured programming in Java including records or simple classes. No abstractions, inheritance, Collections or other higher level Java features may be used.“
@@ -26,7 +26,7 @@
 |---|---|---|
 | Woche 4 (16.10.2026, 23:00) | Git-Link (`redl_git_project.txt`) mit readme.md, features.md, agents.md, Prompt-Tagebuch | abgegeben |
 | Woche 8 (fällig 22.11.2026) | Lauffähiger Code, `manual.md`, mind. 1 Feature mit ✅, Screenshot eines Breakpoints, erweitertes Prompt-Tagebuch | verspätet am 23.11. |
-| Woche 12 | Mind. 5 Features fertig mit ✅, Code kompiliert, 3-Minuten-Video | offen |
+| Woche 12 (fällig 15.12.2026) | Mind. 5 Features fertig mit ✅, Code kompiliert, 3-Minuten-Video | in Arbeit |
 | Selbststudium | Präsentation „Lessons learned“ (Projekt, Erkenntnisse mit Beispielen, was man anders machen würde) | offen |
 
 **Dateien im Repo:** `README.md`, `features.md` (42 Features + Umsetzungsreihenfolge), `agents.md`, `memory.md`, `prompt_diary.md`
@@ -47,7 +47,7 @@
 - **Hinweis-Steigerung:** Tag 2 Untersuchungen. Ab Tag 3 Anspielungen (Spuren, kryptische Botschaften, Hinterlassenschaften der Opfer). Späte Tage eindeutigere Hinweise wie Funksprüche anderer Schutzräume.
 - **Zwei Analysephasen:** früh Aussagen mit dem Bunkerprotokoll abgleichen, spät Persönlichkeiten mit dem Profil des Wesens.
 
-**Nachtregel:** Feste Opferreihenfolge. Hat der Spieler am Abend genau die nächste Zielperson getötet, stirbt in dieser Nacht niemand, und die Reihenfolge rückt weiter.
+**Nachtregel:** Feste Opferreihenfolge. Ist die nächste Zielperson bereits tot (egal wann der Spieler sie getötet hat), stirbt in dieser Nacht niemand; die Reihenfolge rückt trotzdem weiter. Schlechtes Ende, sobald **höchstens** ein Mensch neben Johan lebt.
 
 **Opfer-Reihenfolge:** Marvin → Daria → Pablo → Vincent → Tobias → Nora. Anna bleibt übrig.
 

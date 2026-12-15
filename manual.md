@@ -1,7 +1,7 @@
 # Bedienungsanleitung – Larvatus Nemo
 
 **Autor:** Daniel Redl
-**Stand:** Version 0.1 (Hauptmenü und Anleitung)
+**Stand:** Version 1.0 (spielbarer Kern)
 
 ## Starten
 
@@ -9,7 +9,7 @@
 1. Projektordner öffnen.
 2. `Main.java` öffnen.
 3. Auf den grünen Pfeil neben `public static void main` klicken.
-4. Das Spiel läuft unten im Run-Fenster (Konsole). Dort werden auch die Eingaben gemacht.
+4. Das Spiel läuft unten in der Konsole. Dort werden auch die Eingaben gemacht.
 
 ### Im Terminal
 ```
@@ -19,45 +19,52 @@ java -cp out Main
 
 ## Steuerung
 
-Das Spiel wird nur über **Zahlen** gesteuert. Jede Auswahl hat eine Nummer davor:
-Zahl eintippen und mit **Enter** bestätigen.
-
-Ungültige Eingaben (Buchstaben oder Zahlen außerhalb der Auswahl) werden abgefangen.
-Das Spiel fragt dann einfach noch einmal.
+Das Spiel wird nur über **Zahlen** gesteuert: Zahl eintippen und mit **Enter** bestätigen.
+Ungültige Eingaben werden abgefangen, das Spiel fragt dann noch einmal.
 
 ## Hauptmenü
 
-Nach dem Start erscheint der Titel und dieses Menü:
-
-```
-1) Spiel starten
-2) Anleitung
-3) Beenden
-```
-
 | Eingabe | Was passiert |
 |---|---|
-| `1` | Zeigt das Intro (der weltweite Alarm und die acht Menschen vor der Schleuse). Danach geht es zurück ins Hauptmenü. |
-| `2` | Zeigt die Anleitung: Spielziel, Tagesablauf und Steuerung. |
-| `3` | Beendet das Programm. |
+| `1` | Neues Spiel starten |
+| `2` | Anleitung anzeigen |
+| `3` | Programm beenden |
 
-## Beispiel
+## Spielablauf
 
-```
-1) Spiel starten
-2) Anleitung
-3) Beenden
+Nach dem Intro beginnt **Tag 1**. Jeder Tag läuft gleich ab:
 
-Auswahl: abc
-Bitte eine Zahl von 1 bis 3 eingeben.
-Auswahl: 2
+### Tag – 5 Aktionen
+Du startest im Gemeinschaftsraum. Angezeigt werden der Raum und wer gerade dort ist.
 
---- ANLEITUNG ---
-...
-```
+| Eingabe | Aktion | Kostet |
+|---|---|---|
+| `1` | **Raum wechseln** – Liste der angrenzenden Räume | 1 Aktion |
+| `2` | **Mit jemandem sprechen** – Person im Raum wählen | 1 Aktion |
+| `3` | **Jemanden untersuchen** – Puls und Temperatur messen (erst ab Tag 2) | 1 Aktion |
+| `4` | **Raum durchsuchen** | 1 Aktion |
+| `5` | **Tag beenden** | – |
 
-## Noch nicht spielbar
+In jedem Untermenü führt die letzte Nummer **„Zurück“**, ohne eine Aktion zu verbrauchen.
 
-Das eigentliche Spiel (Räume, Gespräche, Tag-/Nacht-Zyklus) ist in Arbeit.
-Welche Features fertig sind, steht mit ✅ in `features.md`.
-Diese Anleitung wird mit jedem neuen Feature erweitert.
+### Abend (ab Tag 2)
+Alle Lebenden werden aufgelistet. Du kannst eine Person töten oder mit `0` niemanden.
+
+### Nacht
+Der Nachahmer tötet. Am Morgen erfährst du, wer gestorben ist und wo die Leiche gefunden wurde.
+Hast du das nächste Opfer schon selbst getötet, stirbt in dieser Nacht niemand.
+
+## Enden
+
+| Ende | Bedingung |
+|---|---|
+| **Gutes Ende** | Du tötest den Nachahmer, ohne vorher einen Unschuldigen getötet zu haben. |
+| **Neutrales Ende** | Du tötest den Nachahmer, hast aber vorher Unschuldige getötet. |
+| **Schlechtes Ende** | Neben dem Nachahmer lebt höchstens noch ein Mensch. |
+
+Am Ende zeigt eine **Bilanz**, wen du getötet hast und was diese Person wirklich war.
+
+## Tipps
+- Sprich mit allen. Die Aussagen ändern sich im Lauf der Tage.
+- Vergleiche die Vitalwerte über mehrere Tage.
+- Durchsuche den Gemeinschaftsraum.

@@ -7,10 +7,10 @@ Legende: **[Kern]** = notwendig für ein spielbares Spiel · **[Erweitert]** = v
 
 ## Grundsystem
 1. ✅ **[Kern]** Startbildschirm mit Titel, Intro-Text (der weltweite Alarm) und Hauptmenü (Spiel starten, Anleitung, Beenden)
-2. **[Kern]** Steuerung über nummerierte Menüs: Der Spieler wählt jede Aktion per Zahl (z. B. `1) Raum wechseln`, `2) Mit jemandem sprechen`, `3) Jemanden untersuchen`, `4) Raum durchsuchen`, `5) Notizbuch`)
+2. ✅ **[Kern]** Steuerung über nummerierte Menüs: Der Spieler wählt jede Aktion per Zahl (z. B. `1) Raum wechseln`, `2) Mit jemandem sprechen`, `3) Jemanden untersuchen`, `4) Raum durchsuchen`, `5) Notizbuch`)
 3. ✅ **[Kern]** Anleitung im Hauptmenü, die Spielziel, Tagesablauf und Menüs erklärt
-4. **[Kern]** Bewegung zwischen den 10 Räumen des Bunkers
-5. **[Kern]** Raumbeschreibung beim Betreten, mit den Personen, die gerade anwesend sind
+4. ✅ **[Kern]** Bewegung zwischen den 10 Räumen des Bunkers
+5. ✅ **[Kern]** Raumbeschreibung beim Betreten, mit den Personen, die gerade anwesend sind
 
 ## Einlass (Tag 0)
 6. **[Kern]** Einlass-Sequenz: Die acht Personen treffen nacheinander an der Schleuse ein
@@ -18,8 +18,8 @@ Legende: **[Kern]** = notwendig für ein spielbares Spiel · **[Erweitert]** = v
 8. **[Kern]** Ärztliche Erstuntersuchung: Puls, Pupillen, Temperatur, Atmung werden als Ausgangswerte gespeichert
 
 ## Tag 1: Die Ruhe
-9. **[Kern]** Entspannter erster Tag ohne Ermittlungsfunktionen: Gespräche, Kennenlernen, kleine Konflikte
-10. **[Kern]** Kuckuck-Sachtext im Gemeinschaftsraum (lesbar mit `lies buch`) als einer der ersten, harmlos getarnten Hinweise
+9. ✅ **[Kern]** Entspannter erster Tag ohne Ermittlungsfunktionen: Gespräche, Kennenlernen, kleine Konflikte
+10. ✅ **[Kern]** Kuckuck-Sachtext im Gemeinschaftsraum (gefunden mit „Raum durchsuchen“) als einer der ersten, harmlos getarnten Hinweise
 11. **[Erweitert]** Unauffällige Unstimmigkeiten am ersten Tag, die erst im Nachhinein Bedeutung bekommen
 
 ## Untersuchung & Analyse (ab Tag 2)
@@ -29,16 +29,16 @@ Legende: **[Kern]** = notwendig für ein spielbares Spiel · **[Erweitert]** = v
 15. **[Kern]** Notizbuch: Gefundene Hinweise und wichtige Aussagen werden automatisch pro Person gesammelt und können jederzeit angezeigt werden
 16. **[Erweitert]** Verdachtsskala pro Person (0–10), die der Spieler selbst setzt
 17. **[Erweitert]** Zwei Analysephasen: erst Aussagen abgleichen, in den späten Tagen neue Dialoge, die Persönlichkeit und Verhalten in den Vordergrund stellen
-18. **[Erweitert]** Der Nachahmer lügt nie: Alle seine Aussagen sind wahr, aber mehrdeutig formuliert
+18. ✅ **[Erweitert]** Der Nachahmer lügt nie: Alle seine Aussagen sind wahr, aber mehrdeutig formuliert
 19. **[Erweitert]** Spiegeln: Der Nachahmer übernimmt Formulierungen anderer, auch von bereits Verstorbenen
-20. **[Erweitert]** Pablo beschuldigt reihum verschiedene Personen, darunter berechtigt, aber unauffällig auch Johan
+20. ✅ **[Erweitert]** Pablo beschuldigt reihum verschiedene Personen, darunter berechtigt, aber unauffällig auch Johan
 
 ## Tag-/Nacht-Zyklus
-21. **[Kern]** Tageszyklus mit begrenzten Aktionen pro Tag (jede Aktion kostet Zeit)
-22. **[Kern]** Abendentscheidung ab Tag 2: Der Spieler kann freiwillig eine Person töten oder niemanden
-23. **[Kern]** Nachtphase: Der Nachahmer tötet nach fester Reihenfolge (Marvin → Daria → Pablo → Vincent → Tobias → Nora)
-24. **[Kern]** Hat der Spieler die nächste Zielperson selbst getötet, stirbt in dieser Nacht niemand
-25. **[Kern]** Morgenbericht: Wer ist gestorben, wo wurde die Leiche gefunden
+21. ✅ **[Kern]** Tageszyklus mit begrenzten Aktionen pro Tag (jede Aktion kostet Zeit)
+22. ✅ **[Kern]** Abendentscheidung ab Tag 2: Der Spieler kann freiwillig eine Person töten oder niemanden
+23. ✅ **[Kern]** Nachtphase: Der Nachahmer tötet nach fester Reihenfolge (Marvin → Daria → Pablo → Vincent → Tobias → Nora)
+24. ✅ **[Kern]** Hat der Spieler die nächste Zielperson selbst getötet, stirbt in dieser Nacht niemand
+25. ✅ **[Kern]** Morgenbericht: Wer ist gestorben, wo wurde die Leiche gefunden
 
 ## Hinweise & Steigerung
 26. **[Kern]** Steigernde Hinweisstufen: Tag 1 harmlose Hinweise, Tag 2 Untersuchungen, ab Tag 3 Anspielungen, späte Tage eindeutigere Hinweise
@@ -56,10 +56,10 @@ Legende: **[Kern]** = notwendig für ein spielbares Spiel · **[Erweitert]** = v
 36. **[Erweitert]** Wird Vincent vorher getötet, geht sein Hinweis verloren
 
 ## Enden
-37. **[Kern]** Gutes Ende: Nachahmer getötet, kein Unschuldiger getötet
-38. **[Kern]** Neutrales Ende: Nachahmer getötet, aber zuvor Unschuldige getötet
-39. **[Kern]** Schlechtes Ende: Nur noch der Spieler, der Nachahmer und ein Mensch leben; der Nachahmer lässt die Maske fallen
-40. **[Erweitert]** Schlussbilanz: Übersicht, wen der Spieler wann getötet hat und was die Wahrheit über diese Person war
+37. ✅ **[Kern]** Gutes Ende: Nachahmer getötet, kein Unschuldiger getötet
+38. ✅ **[Kern]** Neutrales Ende: Nachahmer getötet, aber zuvor Unschuldige getötet
+39. ✅ **[Kern]** Schlechtes Ende: Nur noch der Spieler, der Nachahmer und ein Mensch leben; der Nachahmer lässt die Maske fallen
+40. ✅ **[Erweitert]** Schlussbilanz: Übersicht, wen der Spieler wann getötet hat und was die Wahrheit über diese Person war
 
 ## Optionales
 41. **[Optional]** Textausgabe mit Verzögerung (Schreibmaschinen-Effekt) für mehr Atmosphäre – benötigt `Thread.sleep`, nur nach Rücksprache mit der LV

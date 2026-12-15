@@ -43,11 +43,10 @@ public class Main {
 
     /**
      * Startet ein neues Spiel.
-     * Vorerst nur das Intro – die Spielschleife folgt mit Feature 2, 4 und 5.
+     * Die eigentliche Spiellogik steht in Spiel.java.
      */
     static void starteSpiel(Scanner sc) {
-        System.out.println(Texte.INTRO);
-        System.out.println("(Das Spiel ist noch im Aufbau.)");
+        Spiel.starte(sc);
     }
 
     /**
